@@ -18964,7 +18964,7 @@ attributes = {
             'name': 'AI_ANALOG_PATH_DELAY',
             'python_class_name': 'AIChannel',
             'python_data_type': 'float',
-            'python_description': "Indicates the analog path delay for the channel's configuration. This value is in the units you specify with **ai_analog_path_delay_units**.",
+            'python_description': "Indicates the baseline analog path delay for the channel's active gain configuration. This value is in the units you specify with **ai_analog_path_delay_units**.",
             'resettable': False,
             'type': 'float64'
         },
@@ -18996,7 +18996,7 @@ attributes = {
             'name': 'AI_ANALOG_PATH_DELAY_UNITS',
             'python_class_name': 'AIChannel',
             'python_data_type': 'DigitalWidthUnits4',
-            'python_description': 'Specifies the units for **ai_analog_path_delay**.',
+            'python_description': 'Specifies whether **ai_analog_path_delay** is returned in seconds or sample-clock periods. The default is seconds.',
             'resettable': True,
             'type': 'int32'
         }
