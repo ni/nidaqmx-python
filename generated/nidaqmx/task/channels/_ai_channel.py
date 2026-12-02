@@ -312,8 +312,8 @@ class AIChannel(Channel):
     def ai_analog_path_delay_units(self):
         """
         :class:`nidaqmx.constants.DigitalWidthUnits`: Specifies whether
-            **ai_analog_path_delay** is returned in seconds or sample-
-            clock periods. The default is seconds.
+            **ai_analog_path_delay** is returned in seconds or sample-clock periods.
+            The default is seconds.
         """
 
         val = self._interpreter.get_chan_attribute_int32(self._handle, self._name, 0x31f8)
