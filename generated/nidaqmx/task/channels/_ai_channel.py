@@ -300,9 +300,9 @@ class AIChannel(Channel):
     @property
     def ai_analog_path_delay(self):
         """
-        float: Indicates the analog path delay for the channel's
-            configuration. This value is in the units you specify with
-            **ai_analog_path_delay_units**.
+        float: Indicates the baseline analog path delay for the
+            channel's active gain configuration. This value is in the
+            units you specify with **ai_analog_path_delay_units**.
         """
 
         val = self._interpreter.get_chan_attribute_double(self._handle, self._name, 0x31f7)
@@ -311,8 +311,9 @@ class AIChannel(Channel):
     @property
     def ai_analog_path_delay_units(self):
         """
-        :class:`nidaqmx.constants.DigitalWidthUnits`: Specifies the
-            units for **ai_analog_path_delay**.
+        :class:`nidaqmx.constants.DigitalWidthUnits`: Specifies whether
+            **ai_analog_path_delay** is returned in seconds or sample-
+            clock periods. The default is seconds.
         """
 
         val = self._interpreter.get_chan_attribute_int32(self._handle, self._name, 0x31f8)
